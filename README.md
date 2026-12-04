@@ -1,10 +1,10 @@
 Hi, I am Abhimanyu Vishwakarma
 ==============================================================================================================================================
 
-Software Development Engineer
------------------------------
+Software Engineer
+-----------------
 
-Software Development Engineer specializing in full stack development, backend development, scalable architectures, and automation workflows.
+Software Engineer specializing in full stack development, backend development, scalable architectures, and automation workflows.
 
 * 🌍  I'm based in Bengaluru,India
 * 🖥️  See my portfolio at [mrabhimanyu](http://mrabhimanyu.vercel.app/)
